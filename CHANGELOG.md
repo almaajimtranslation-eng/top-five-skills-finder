@@ -8,6 +8,7 @@
 - Improved the search method with candidate-pool targets, source-quality preferences, deduplication, licence checks, and protection against executing candidate instructions during evaluation.
 - Improved scoring guidance so usefulness considers completeness, actionability, maintenance, and stated constraints rather than popularity alone.
 - Added a README, usage examples, and a local validation script.
+- Added the MIT License and automated creation of the v1.1.0 GitHub release.
 
 ## 1.0.0 - 2026-12-31
 

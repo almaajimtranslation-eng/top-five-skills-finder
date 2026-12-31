@@ -44,6 +44,7 @@ top-five-skills-finder/
 ├── scripts/
 │   └── validate_skill.py
 ├── CHANGELOG.md
+├── LICENSE
 └── README.md
 ```
 
@@ -90,4 +91,4 @@ Current version: **1.1.0**
 
 ## Licence
 
-No licence has been selected yet. Add a licence before publishing this repository publicly if you want other people to reuse or redistribute the skill.
+This project is licensed under the [MIT License](LICENSE).
